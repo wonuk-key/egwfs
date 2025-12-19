@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# PHP
+/vendor/
+composer.lock
+
+# env / config
+.env
+.env.*
+config.local.php
+
+# logs / cache
+logs/
+cache/
+tmp/
+
+# upload
+uploads/
